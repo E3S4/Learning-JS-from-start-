@@ -6,6 +6,8 @@ function changetxt() {
     message = "YO grandpa 😎";
   }  else if (age > 13) {
     message = "Teen Chaos arc";
+  }else if (age < 0) {
+    message = "you unlocked The forbidden age ";
   }
  else {
     message = "Stfu you kiddo 💀";
